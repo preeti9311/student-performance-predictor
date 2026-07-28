@@ -86,4 +86,6 @@ Open your browser and visit:
 ```text
 http://127.0.0.1:5000
 ```
+## Live Demo
 
+🔗 [Student Performance Predictor](https://student-performance-predictor-ljrs.onrender.com/)
